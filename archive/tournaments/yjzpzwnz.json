@@ -1,0 +1,176 @@
+{
+  "id": "yjzpzwnz",
+  "source": "lichess",
+  "name": "Arena dos Cavaleiros 28 ed. Arena",
+  "edition": 28,
+  "startsAt": "2026-12-13T22:00:00Z",
+  "finishesAt": "2026-12-13T23:00:00Z",
+  "minutes": 60,
+  "clock": {
+    "initial": 300,
+    "increment": 2
+  },
+  "perf": "blitz",
+  "variant": "standard",
+  "rated": true,
+  "createdBy": "vifranca",
+  "teamMember": "cavaleiros-do-centro",
+  "nbPlayers": 14,
+  "games": 35,
+  "validation": {
+    "checks": [
+      "system",
+      "name",
+      "variant",
+      "team",
+      "minutes",
+      "finished",
+      "players",
+      "games"
+    ],
+    "override": null
+  },
+  "fetchedAt": "2026-12-14T10:32:31.956295Z",
+  "standings": [
+    {
+      "username": "Luffytaro",
+      "rank": 1,
+      "score": 17,
+      "rating": 2018,
+      "performance": 2057,
+      "games": 7,
+      "title": null,
+      "sheet": "2204522"
+    },
+    {
+      "username": "tucanrojo23",
+      "rank": 2,
+      "score": 12,
+      "rating": 2013,
+      "performance": 2115,
+      "games": 4,
+      "title": null,
+      "sheet": "4422"
+    },
+    {
+      "username": "jocsjunior",
+      "rank": 3,
+      "score": 12,
+      "rating": 1930,
+      "performance": 2081,
+      "games": 6,
+      "title": null,
+      "sheet": "422022"
+    },
+    {
+      "username": "Mittchelll",
+      "rank": 4,
+      "score": 12,
+      "rating": 1670,
+      "performance": 1779,
+      "games": 9,
+      "title": null,
+      "sheet": "032030202"
+    },
+    {
+      "username": "Geraldosilva",
+      "rank": 5,
+      "score": 8,
+      "rating": 1989,
+      "performance": 1840,
+      "games": 5,
+      "title": null,
+      "sheet": "04220"
+    },
+    {
+      "username": "Eduardo-Lucad",
+      "rank": 6,
+      "score": 6,
+      "rating": 1732,
+      "performance": 1724,
+      "games": 7,
+      "title": null,
+      "sheet": "0002022"
+    },
+    {
+      "username": "vivoangelo",
+      "rank": 7,
+      "score": 6,
+      "rating": 1523,
+      "performance": 1650,
+      "games": 7,
+      "title": null,
+      "sheet": "0022002"
+    },
+    {
+      "username": "REParaNotE",
+      "rank": 8,
+      "score": 4,
+      "rating": 1585,
+      "performance": 1887,
+      "games": 3,
+      "title": null,
+      "sheet": "220"
+    },
+    {
+      "username": "magal100",
+      "rank": 9,
+      "score": 3,
+      "rating": 1706,
+      "performance": 1466,
+      "games": 5,
+      "title": null,
+      "sheet": "12000"
+    },
+    {
+      "username": "joacijc",
+      "rank": 10,
+      "score": 3,
+      "rating": 1618,
+      "performance": 1372,
+      "games": 5,
+      "title": null,
+      "sheet": "10020"
+    },
+    {
+      "username": "diogobaffonseca",
+      "rank": 11,
+      "score": 2,
+      "rating": 1313,
+      "performance": 1343,
+      "games": 6,
+      "title": null,
+      "sheet": "020000"
+    },
+    {
+      "username": "nobre_estilo",
+      "rank": 12,
+      "score": 0,
+      "rating": 1725,
+      "performance": 1494,
+      "games": 1,
+      "title": null,
+      "sheet": "0"
+    },
+    {
+      "username": "eduardobelens",
+      "rank": 13,
+      "score": 0,
+      "rating": 1376,
+      "performance": 1074,
+      "games": 5,
+      "title": null,
+      "sheet": "00000"
+    },
+    {
+      "username": "vifranca",
+      "rank": 14,
+      "score": 0,
+      "rating": 1034,
+      "performance": null,
+      "games": 0,
+      "title": null,
+      "sheet": ""
+    }
+  ]
+}
