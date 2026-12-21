@@ -1,0 +1,136 @@
+{
+  "id": "grsdXPqL",
+  "source": "lichess",
+  "name": "Arena dos Cavaleiros 29a ed. Arena",
+  "edition": 29,
+  "startsAt": "2026-12-20T22:00:00Z",
+  "finishesAt": "2026-12-20T23:00:00Z",
+  "minutes": 60,
+  "clock": {
+    "initial": 300,
+    "increment": 2
+  },
+  "perf": "blitz",
+  "variant": "standard",
+  "rated": true,
+  "createdBy": "matheuslao",
+  "teamMember": "cavaleiros-do-centro",
+  "nbPlayers": 10,
+  "games": 15,
+  "validation": {
+    "checks": [
+      "system",
+      "name",
+      "variant",
+      "team",
+      "minutes",
+      "finished",
+      "players",
+      "games"
+    ],
+    "override": null
+  },
+  "fetchedAt": "2026-12-21T01:53:36.974594Z",
+  "standings": [
+    {
+      "username": "joacijc",
+      "rank": 1,
+      "score": 12,
+      "rating": 1647,
+      "performance": 1988,
+      "games": 5,
+      "title": null,
+      "sheet": "44220"
+    },
+    {
+      "username": "Geraldosilva",
+      "rank": 2,
+      "score": 8,
+      "rating": 1997,
+      "performance": 1979,
+      "games": 4,
+      "title": null,
+      "sheet": "0422"
+    },
+    {
+      "username": "jocsjunior",
+      "rank": 3,
+      "score": 6,
+      "rating": 1938,
+      "performance": 1960,
+      "games": 4,
+      "title": null,
+      "sheet": "2022"
+    },
+    {
+      "username": "magal100",
+      "rank": 4,
+      "score": 6,
+      "rating": 1717,
+      "performance": 1788,
+      "games": 6,
+      "title": null,
+      "sheet": "022020"
+    },
+    {
+      "username": "paulo713",
+      "rank": 5,
+      "score": 2,
+      "rating": 1673,
+      "performance": 2008,
+      "games": 1,
+      "title": null,
+      "sheet": "2"
+    },
+    {
+      "username": "eduardobelens",
+      "rank": 6,
+      "score": 2,
+      "rating": 1394,
+      "performance": 1534,
+      "games": 3,
+      "title": null,
+      "sheet": "002"
+    },
+    {
+      "username": "nobre_estilo",
+      "rank": 7,
+      "score": 0,
+      "rating": 1808,
+      "performance": 1213,
+      "games": 1,
+      "title": null,
+      "sheet": "0"
+    },
+    {
+      "username": "matheuslao",
+      "rank": 8,
+      "score": 0,
+      "rating": 1155,
+      "performance": null,
+      "games": 0,
+      "title": null,
+      "sheet": ""
+    },
+    {
+      "username": "vivoangelo",
+      "rank": 9,
+      "score": 0,
+      "rating": 1504,
+      "performance": 1121,
+      "games": 6,
+      "title": null,
+      "sheet": "000000"
+    },
+    {
+      "username": "Kaiolow",
+      "rank": 10,
+      "score": 0,
+      "rating": 1044,
+      "performance": null,
+      "games": 0,
+      "title": null,
+      "sheet": ""
+    }
+  ]
+}
